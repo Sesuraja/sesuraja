@@ -18,6 +18,36 @@
     "code": "https://github.com/Sesuraja/Indoor-Navigation-Using-AR"
   }
 },
+  {
+  "name": "Aperture People Tracking in Construction",
+  "desc": "An AI-Powered UHF RFID People Tracking System Designed For Construction Sites. It Enables Real-Time Workforce Monitoring, Personnel Location Tracking, Attendance Management, Movement Analytics, Digital Twin Visualization, And Safety Compliance Monitoring Through An Intelligent Dashboard.",
+  "image": "../assets/images/people-tracking.jpeg",
+  "category": "aiot",
+  "links": {
+    "view": "https://github.com/Sesuraja/Aperture-People-Tracking-Construction",
+    "code": "https://github.com/Sesuraja/Aperture-People-Tracking-Construction"
+  }
+},
+{
+  "name": "Automotive Assembly Tool Monitoring",
+  "desc": "An AI-Powered Industrial Monitoring System That Uses BLE Vibration Sensors And Machine Learning To Monitor Automotive Assembly Tools. It Analyzes Real-Time Vibration Data, Detects Abnormal Operating Conditions, Predicts Tool Health, And Automatically Triggers Safety Actions Such As Speed Reduction And Emergency Shutdown.",
+  "image": "../assets/images/automotive-monitoring.jpeg",
+  "category": "aiot",
+  "links": {
+    "view": "https://github.com/Sesuraja/Automotive-Assembly-Tool-Monitoring",
+    "code": "https://github.com/Sesuraja/Automotive-Assembly-Tool-Monitoring"
+  }
+},
+{
+  "name": "Intelligent Inventory Reconciliation and Misplacement Detection",
+  "desc": "An AI-Powered Warehouse Intelligence System That Uses UHF RFID Technology And Machine Learning To Track Inventory Across Warehouse Shelves. It Automatically Identifies Correctly Stored, Misplaced, Missing, And Unread Items, Analyzes Inventory Discrepancies, Predicts RFID Reading Reliability, And Provides Real-Time Warehouse Monitoring And Automated Reconciliation.",
+  "image": "../assets/images/intelligent-inventory.jpeg",
+  "category": "aiot",
+  "links": {
+    "view": "https://github.com/Sesuraja/Intelligent-Inventory-Reconciliation-and-Misplacement-Detection",
+    "code": "https://github.com/Sesuraja/Intelligent-Inventory-Reconciliation-and-Misplacement-Detection"
+  }
+}
 {
   "name": "Super App Framework For Multi-Application (OneGenius)",
   "desc": "Developed a mobile application that seamlessly integrates multiple web applications into a unified platform, enhancing user experience and productivity.",
