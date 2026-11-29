@@ -1,180 +1,387 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link id='favicon' rel="shortcut icon" href="/assets/images/favicon.png" type="image/x-png">
+
     <title>Projects | Portfolio Sesu Raja</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon"
+        href="/sesuraja/assets/images/favicon.png"
+        type="image/png">
 </head>
+
 <body oncontextmenu="return false">
 
-<!-- navbar starts -->
-<header>
-        <a href="/" class="logo"><i class="fab fa-node-js"></i> Sesu</a>
+<!-- ================= NAVBAR STARTS ================= -->
 
-        <div id="menu" class="fas fa-bars"></div>
-        <nav class="navbar">
-            <ul>
+<header>
+
+    <a href="/sesuraja/" class="logo">
+        <i class="fab fa-node-js"></i> Sesu
+    </a>
+
+    <div id="menu" class="fas fa-bars"></div>
+
+    <nav class="navbar">
+        <ul>
             <li><a href="../index.html#home">Home</a></li>
             <li><a href="../index.html#about">About</a></li>
             <li><a href="../index.html#skills">Skills</a></li>
             <li><a href="../index.html#education">Education</a></li>
-            <li><a class="active" href="../index.html#work">Project</a></li>
+            <li><a class="active" href="../index.html#work">Projects</a></li>
             <li><a href="../index.html#contact">Contact</a></li>
-            </ul>
-        </nav>
-</header>
-<!-- navbar ends -->
+        </ul>
+    </nav>
 
-<!-- work project section starts -->
+</header>
+
+<!-- ================= NAVBAR ENDS ================= -->
+
+
+<!-- ================= PROJECT SECTION STARTS ================= -->
+
 <section class="work" id="work">
 
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Made</span></h2>
+    <h2 class="heading">
+        <i class="fas fa-laptop-code"></i>
+        Projects <span>Made</span>
+    </h2>
+
+    <div class="box-container">
 
 
-  <div class="box-container">
-	  
-    
-    <div class="box tilt">
-      <img draggable="false" src="./assets/images/ar.jpg" alt="project" />
-      <div class="content">
-        <div class="tag">
-        <h3>Face Recognition Attendance System</h3>
+        <!-- PROJECT 1: PEOPLE TRACKING -->
+
+        <div class="box tilt">
+
+            <img draggable="false"
+                 loading="lazy"
+                 src="/sesuraja/assets/images/projects/people-tracking.jpg"
+                 alt="People Tracking in Construction">
+
+            <div class="content">
+
+                <div class="tag">
+                    <h3>People Tracking in Construction</h3>
+                </div>
+
+                <div class="desc">
+
+                    <p>
+                        An AI-powered UHF RFID system that tracks construction
+                        workers, monitors attendance, analyzes workforce movement,
+                        and improves real-time site safety and visibility.
+                    </p>
+
+                    <div class="btns">
+
+                        <a href="https://github.com/Sesuraja/Aperture-People-Tracking-Construction"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fas fa-eye"></i> View
+                        </a>
+
+                        <a href="https://github.com/Sesuraja/Aperture-People-Tracking-Construction"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Code <i class="fas fa-code"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
         </div>
-        <div class="desc">
-          <p>A Face Recognition Attendance System Uses Facial Verification To Automatically Record An Employee's Attendance And Scan Their Facial Features</p>
-          <div class="btns">
-            <a href="https://github.com/Sesuraja/Face-Recognition-Attendance-System-" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a>
-            <a href="https://github.com/Sesuraja/Face-Recognition-Attendance-System-" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>
-          </div>
+
+
+        <!-- PROJECT 2: AUTOMOTIVE ASSEMBLY TOOL MONITORING -->
+
+        <div class="box tilt">
+
+            <img draggable="false"
+                 loading="lazy"
+                 src="/sesuraja/assets/images/projects/automotive-monitoring.jpg"
+                 alt="Automotive Assembly Tool Monitoring">
+
+            <div class="content">
+
+                <div class="tag">
+                    <h3>Automotive Assembly Tool Monitoring</h3>
+                </div>
+
+                <div class="desc">
+
+                    <p>
+                        AI-powered BLE monitoring detects abnormal tool vibrations,
+                        predicts equipment health, and enables intelligent
+                        maintenance decisions for reliable automotive assembly operations.
+                    </p>
+
+                    <div class="btns">
+
+                        <a href="https://github.com/Sesuraja/Automotive-Assembly-Tool-Monitoring"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fas fa-eye"></i> View
+                        </a>
+
+                        <a href="https://github.com/Sesuraja/Automotive-Assembly-Tool-Monitoring"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Code <i class="fas fa-code"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
         </div>
-      </div>
-    </div> 
 
-	  <!-- Project 1: People Tracking -->
-<div class="box tilt">
-  <img draggable="false" src="./assets/images/projects/people-tracking.jpg" alt="People Tracking in Construction" />
-  <div class="content">
-    <div class="tag">
-      <h3>People Tracking in Construction</h3>
-    </div>
-    <div class="desc">
-      <p>An AI-powered UHF RFID system that tracks construction workers, monitors attendance, analyzes workforce movement, and improves real-time site safety and visibility.</p>
-      <div class="btns">
-        <a href="https://github.com/Sesuraja/Aperture-People-Tracking-Construction" class="btn" target="_blank" rel="noopener noreferrer"><i class="fas fa-eye"></i> View</a>
-        <a href="https://github.com/Sesuraja/Aperture-People-Tracking-Construction" class="btn" target="_blank" rel="noopener noreferrer">Code <i class="fas fa-code"></i></a>
-      </div>
-    </div>
-  </div>
-</div>
 
-<!-- Project 2: Automotive Assembly Tool Monitoring -->
-<div class="box tilt">
-  <img draggable="false" src="./assets/images/projects/automotive-monitoring.jpg" alt="Automotive Assembly Tool Monitoring" />
-  <div class="content">
-    <div class="tag">
-      <h3>Automotive Assembly Tool Monitoring</h3>
-    </div>
-    <div class="desc">
-      <p>AI-powered BLE monitoring detects abnormal tool vibrations, predicts equipment health, and enables intelligent maintenance decisions for reliable automotive assembly operations.</p>
-      <div class="btns">
-        <a href="https://github.com/Sesuraja/Automotive-Assembly-Tool-Monitoring" class="btn" target="_blank" rel="noopener noreferrer"><i class="fas fa-eye"></i> View</a>
-        <a href="https://github.com/Sesuraja/Automotive-Assembly-Tool-Monitoring" class="btn" target="_blank" rel="noopener noreferrer">Code <i class="fas fa-code"></i></a>
-      </div>
-    </div>
-  </div>
-</div>
+        <!-- PROJECT 3: INTELLIGENT INVENTORY RECONCILIATION -->
 
-<!-- Project 3: Intelligent Inventory Reconciliation -->
-<div class="box tilt">
-  <img draggable="false" src="./assets/images/projects/intelligent-inventory.jpg" alt="Intelligent Inventory Reconciliation" />
-  <div class="content">
-    <div class="tag">
-      <h3>Intelligent Inventory Reconciliation and Misplacement Detection</h3>
-    </div>
-    <div class="desc">
-      <p>AI-powered UHF RFID tracking identifies misplaced, missing, and mismatched products, automates inventory reconciliation, and delivers real-time visibility across warehouse storage and operations.</p>
-      <div class="btns">
-        <a href="https://github.com/Sesuraja/Intelligent-Inventory-Reconciliation-and-Misplacement-Detection" class="btn" target="_blank" rel="noopener noreferrer"><i class="fas fa-eye"></i> View</a>
-        <a href="https://github.com/Sesuraja/Intelligent-Inventory-Reconciliation-and-Misplacement-Detection" class="btn" target="_blank" rel="noopener noreferrer">Code <i class="fas fa-code"></i></a>
-      </div>
-    </div>
-  </div>
-</div>
+        <div class="box tilt">
 
-    <div class="box tilt">
-      <img draggable="false" src="./assets/images/face.jpeg" alt="project" />
-      <div class="content">
-        <div class="tag">
-        <h3>Indoor Navigation In AR</h3>
+            <img draggable="false"
+                 loading="lazy"
+                 src="/sesuraja/assets/images/projects/intelligent-inventory.jpg"
+                 alt="Intelligent Inventory Reconciliation">
+
+            <div class="content">
+
+                <div class="tag">
+                    <h3>Intelligent Inventory Reconciliation and Misplacement Detection</h3>
+                </div>
+
+                <div class="desc">
+
+                    <p>
+                        AI-powered UHF RFID tracking identifies misplaced,
+                        missing, and mismatched products, automates inventory
+                        reconciliation, and delivers real-time visibility across
+                        warehouse storage and operations.
+                    </p>
+
+                    <div class="btns">
+
+                        <a href="https://github.com/Sesuraja/Intelligent-Inventory-Reconciliation-and-Misplacement-Detection"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fas fa-eye"></i> View
+                        </a>
+
+                        <a href="https://github.com/Sesuraja/Intelligent-Inventory-Reconciliation-and-Misplacement-Detection"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Code <i class="fas fa-code"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
         </div>
-        <div class="desc">
-          <p>This Can Be Viewed Through A Device's Camera, Like A Smartphone. AR-Based Indoor Navigation Can Help Users Navigate Through Complex Buildings Without Using Physical Maps Or Help Desks.</p>
-          <div class="btns">
-            <a href="https://github.com/Sesuraja/Indoor-Navigation-Using-AR" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a>
-            <a href="https://github.com/Sesuraja/Indoor-Navigation-Using-AR" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>
-          </div>
-        </div>
-      </div>
-    </div> 
-	  
-<div class="box tilt">
-      <img draggable="false" src="./assets/images/one.jpg" alt="project" />
-      <div class="content">
-        <div class="tag">
-        <h3>Super App Framework For Multi-Application (OneGenius)</h3>
-        </div>
-        <div class="desc">
-          <p>Developed a mobile application that seamlessly integrates multiple web applications into a unified 
-platform, enhancing user experience and productivity.</p>
-          <div class="btns">
-            <a href="https://github.com/Sesuraja/OneGenius" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a>
-            <a href="https://github.com/Sesuraja/OneGenius" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>
-          </div>
-        </div>
-      </div>
-    </div> 
-</div>
 
-  </div>
 
-  <div class="backbtn">
-    <a href="../index.html" class="btn">
-        <i class="fas fa-arrow-left"></i>
-        <span>Back to Home</span>
-  </a>
-  </div>
+        <!-- PROJECT 4: FACE RECOGNITION ATTENDANCE SYSTEM -->
+
+        <div class="box tilt">
+
+            <img draggable="false"
+                 loading="lazy"
+                 src="/sesuraja/assets/images/ar.jpg"
+                 alt="Face Recognition Attendance System">
+
+            <div class="content">
+
+                <div class="tag">
+                    <h3>Face Recognition Attendance System</h3>
+                </div>
+
+                <div class="desc">
+
+                    <p>
+                        A Face Recognition Attendance System Uses Facial Verification
+                        To Automatically Record An Employee's Attendance And Scan
+                        Their Facial Features.
+                    </p>
+
+                    <div class="btns">
+
+                        <a href="https://github.com/Sesuraja/Face-Recognition-Attendance-System-"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fas fa-eye"></i> View
+                        </a>
+
+                        <a href="https://github.com/Sesuraja/Face-Recognition-Attendance-System-"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Code <i class="fas fa-code"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- PROJECT 5: INDOOR NAVIGATION IN AR -->
+
+        <div class="box tilt">
+
+            <img draggable="false"
+                 loading="lazy"
+                 src="/sesuraja/assets/images/face.jpeg"
+                 alt="Indoor Navigation in AR">
+
+            <div class="content">
+
+                <div class="tag">
+                    <h3>Indoor Navigation In AR</h3>
+                </div>
+
+                <div class="desc">
+
+                    <p>
+                        This Can Be Viewed Through A Device's Camera, Like A Smartphone.
+                        AR-Based Indoor Navigation Can Help Users Navigate Through
+                        Complex Buildings Without Using Physical Maps Or Help Desks.
+                    </p>
+
+                    <div class="btns">
+
+                        <a href="https://github.com/Sesuraja/Indoor-Navigation-Using-AR"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fas fa-eye"></i> View
+                        </a>
+
+                        <a href="https://github.com/Sesuraja/Indoor-Navigation-Using-AR"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Code <i class="fas fa-code"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- PROJECT 6: ONEGENIUS -->
+
+        <div class="box tilt">
+
+            <img draggable="false"
+                 loading="lazy"
+                 src="/sesuraja/assets/images/one.jpg"
+                 alt="OneGenius Super App Framework">
+
+            <div class="content">
+
+                <div class="tag">
+                    <h3>Super App Framework For Multi-Application (OneGenius)</h3>
+                </div>
+
+                <div class="desc">
+
+                    <p>
+                        Developed a mobile application that seamlessly integrates
+                        multiple web applications into a unified platform,
+                        enhancing user experience and productivity.
+                    </p>
+
+                    <div class="btns">
+
+                        <a href="https://github.com/Sesuraja/OneGenius"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fas fa-eye"></i> View
+                        </a>
+
+                        <a href="https://github.com/Sesuraja/OneGenius"
+                           class="btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Code <i class="fas fa-code"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+
+    <!-- BACK TO HOME BUTTON -->
+
+    <div class="backbtn">
+
+        <a href="../index.html" class="btn">
+            <i class="fas fa-arrow-left"></i>
+            <span>Back to Home</span>
+        </a>
+
+    </div>
 
 </section>
-<!-- work project section ends -->
 
-<!-- scroll top btn -->
+<!-- ================= PROJECT SECTION ENDS ================= -->
+
+
+<!-- SCROLL TO TOP -->
+
 <a href="#work" class="fas fa-angle-up" id="scroll-top"></a>
-<!-- scroll back to top -->
 
 
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
-<!-- jquery cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<!-- ================= JAVASCRIPT ================= -->
 
-<!-- vanilla tilt.js links -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js" integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"></script>
 
-<!-- scroll reveal anim -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"></script>
+
 <script src="https://unpkg.com/scrollreveal"></script>
 
-<!-- isotope filter plugin cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha512-Zq2BOxyhvnRFXu0+WE6ojpZLOU2jdnqbrM1hmVdGzyeCa1DgM3X5Q4A/Is9xA1IkbUeDd7755dNNI/PzSf2Pew==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js"
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"></script>
 
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
-
-<script src="./script.js"></script>
+<script src="../script.js"></script>
 
 </body>
 </html>
-
-
